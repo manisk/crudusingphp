@@ -1,0 +1,25 @@
+#main_title {
+  text-align: center;
+  background-color: #333;
+  color: #fff;
+  padding: 20px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.top_box {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px;
+}
+.validation_text {
+  text-align: center;
+  color: red;
+  padding: 20px;
+}
+.update-box {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+}
